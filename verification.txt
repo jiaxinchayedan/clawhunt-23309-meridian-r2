@@ -1,0 +1,37 @@
+Windows / PowerShell / Blender 5.3.0
+$b = Blender 5.3.0 executable
+& $b --background --factory-startup --disable-autoexec Meridian.blend --python-exit-code 1 --python verify.py
+
+Recorded stdout and stderr. Only the line with the absolute local file name is omitted.
+ENV 5.3.0 objects 428 materials 19 links 0 paths [] actions 0
+MODIFIERS {'BEVEL': 335, 'WEIGHTED_NORMAL': 335, 'ARRAY': 1}
+INITIAL {'Drop_mm': 68.0, 'Pitch_deg': 31.0, 'Swing_deg': -23.0, 'Light_pct': 72.0, 'Fin_count': 9}
+VALID_DRIVERS 78
+U mm 0 arc bottom 189.983 length 389.2907 exit error 0.0
+DROP mm, head Z, weight Z, endpoints Z, pulley rad 0 394.0 151.0 229.0 427.0 0.0
+U mm 68 arc bottom 155.983 length 389.2907 exit error 0.0
+DROP mm, head Z, weight Z, endpoints Z, pulley rad 68 326.0 219.0 297.0 359.0 1.079365
+DROP mm, head Z, weight Z, endpoints Z, pulley rad 97 297.0 248.0 326.0 330.0 1.539683
+U mm 183 arc bottom 98.483 length 389.2907 exit error 0.0
+DROP mm, head Z, weight Z, endpoints Z, pulley rad 183 211.0 334.0 412.0 244.0 2.904762
+U mm 194 arc bottom 92.983 length 389.2907 exit error 0.0
+DROP mm, head Z, weight Z, endpoints Z, pulley rad 194 200.0 345.0 423.0 233.0 3.079365
+TRAVEL 195/195
+U length min/max, connector and tangent errors (mm) 389.29062532308836 389.29067553030706 6.151014517439689e-05 7.62939453125e-06
+LOOP 195/195 / 97 mm return travel
+POWER PATH / 111 yaw positions with mixed pitch and travel, both joint centres continuous
+POWER 0.0 0.0 0.0
+POWER 50.0 4.3 6.6
+POWER 100.0 8.6 13.2
+PITCH/SWING 16/16; ARRAY 4-13, 32mm span
+FRAMING 01_Meridian (0.07, 0.943, 0.107, 0.923)
+FRAMING 02_Travel (0.091, 0.919, 0.116, 0.895)
+FORK / HOOD 0 [] []
+SUPPLY / lowest (mm) 0.0475
+PASS / 61 pitches and power entry
+LOOP / 27 mesh poses clear of sampled parts, both boot seats engaged, fixed outlet checked against moving carriage
+TASK drop=150 head_z=244 weight_z=301 angle_rad=2.38095 fins=11 watts=4.30
+PASS / controls, file dependencies, motion, optical carrier and array
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
